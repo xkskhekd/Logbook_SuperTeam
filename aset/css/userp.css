@@ -1,0 +1,44 @@
+#logo {
+  height: 60px;
+  width: 130 px;
+  margin-left: 80px;
+}
+
+#navbar {
+  background-color: rgb(249, 238, 222);
+  margin-bottom: 0 !important;
+  position: relative;
+  top: 0;
+  border: none;
+}
+
+#content {
+  margin-right: 100px;
+  font-size: 20px;
+  font-family: 'Fredoka One', cursive;
+}
+
+#content:hover {
+  color: rgb(226, 132, 9);
+}
+
+.jumbotron {
+  background-color: white;
+  padding-bottom: 0; /* Hindari ruang kosong di bawah */
+  position: relative;
+}
+
+.navbar {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none;
+}
+
+h1,
+h2 {
+  font-family: 'Fredoka One', cursive;
+}
+
+#img_jumbo {
+  width: 450px;
+}

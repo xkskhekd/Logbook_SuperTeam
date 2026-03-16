@@ -1,0 +1,52 @@
+body {
+  background: linear-gradient(to bottom right, #f8b16a, #fff4e8);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+.sidebar {
+  background-color: rgb(67, 63, 63);
+  height: auto;
+  padding: 1rem;
+}
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.dashboard-btn {
+  background-color: #ffa500;
+  color: #fff;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.dashboard-btn a {
+  color: white !important;
+}
+
+.card-custom {
+  background: linear-gradient(145deg, #ffcc70, #ff8c00);
+  border: none;
+  border-radius: 1rem;
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.card-custom:hover {
+  transform: scale(1.05);
+}
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.content {
+  padding: 2rem;
+  background-color: #fff;
+  min-height: 100vh;
+}

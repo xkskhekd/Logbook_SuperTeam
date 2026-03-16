@@ -1,0 +1,82 @@
+body {
+  background-color: rgb(255, 255, 255);
+  font-family: Arial, sans-serif;
+}
+
+.logbook-container {
+  max-width: 500px;
+  margin: 50px auto;
+  background-color: #f5c89d;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.section-title {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.info-item {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.radio-group input[type='radio'] {
+  display: none;
+}
+
+.radio-group label {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 2px solid #b0825c;
+  background-color: #f3e0d0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.radio-group input[type='radio']:checked + label {
+  background-color: #b0825c;
+  color: white;
+  border: 2px solid #8c5a3c;
+}
+
+.btn-save {
+  background-color: #fff;
+  border: 2px solid #b0825c;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: bold;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-save:hover {
+  background-color: #b0825c;
+  color: white;
+}
+
+.info-item {
+  display: flex;
+  gap: 10px;
+}
+
+.info-item strong {
+  width: 120px;
+  display: inline-block;
+  text-align: left;
+}
